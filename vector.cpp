@@ -7,7 +7,7 @@ int main() {
 
     std::cout << "Enter integer numbers (0 to stop): " << std::endl;
 
-    // Leitura dos números
+    
     while (true) {
         std::cin >> num;
         if (num == 0)
@@ -17,7 +17,7 @@ int main() {
 
     std::cout << "\nNumbers in reverse order:" << std::endl;
 
-    // Exibição em ordem reversa
+    
     for (int i = numbers.size() - 1; i >= 0; i--) {
         std::cout << numbers[i] << " ";
     }
